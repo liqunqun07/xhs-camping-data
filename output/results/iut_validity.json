@@ -1,0 +1,62 @@
+{
+  "M1_field_kappa": {
+    "location": {
+      "kappa": 0.184,
+      "label_pos": 9572,
+      "rule_pos": 4935,
+      "in_hard_index": false
+    },
+    "hours": {
+      "kappa": 0.1899,
+      "label_pos": 7068,
+      "rule_pos": 4334,
+      "in_hard_index": false
+    },
+    "ticket": {
+      "kappa": 0.6,
+      "label_pos": 3656,
+      "rule_pos": 4960,
+      "in_hard_index": true
+    },
+    "reservation": {
+      "kappa": 0.6376,
+      "label_pos": 1494,
+      "rule_pos": 1301,
+      "in_hard_index": true
+    },
+    "transport": {
+      "kappa": 0.691,
+      "label_pos": 6197,
+      "rule_pos": 5357,
+      "in_hard_index": true
+    },
+    "nearby": {
+      "kappa": 0.3028,
+      "label_pos": 2634,
+      "rule_pos": 4811,
+      "in_hard_index": false
+    }
+  },
+  "M1_kappa_mean": 0.4342,
+  "M1_main_index_def": "ai_index = count of annotated fields (location, hours, ticket, reservation, transport, nearby); rule-based text index ai_text is supplementary",
+  "M1_hard_index_fields": [
+    "ticket",
+    "reservation",
+    "transport"
+  ],
+  "M1_hard_ai_mean": 1.03,
+  "M1_spearman_main_vs_text": 0.6839,
+  "M1_spearman_main_vs_hard": 0.8687,
+  "M1_spearman_hard_vs_text": 0.7024,
+  "M1_ai_raw_mean": 2.779,
+  "M1_ai_text_mean": 2.332,
+  "M2_amt_rate": 0.1501,
+  "M2_high_price_rate": 0.2514,
+  "M3_immediacy_rate": 0.5524,
+  "M4_photo_guide_rate": 0.3536,
+  "M5_axis_model": "bge-small-zh-v1.5 SemAxis",
+  "M5_n_seed_lux": 15,
+  "M5_n_seed_eve": 15,
+  "M5_semaxis_mean": -0.0211,
+  "exposure_days_median": 159.0
+}

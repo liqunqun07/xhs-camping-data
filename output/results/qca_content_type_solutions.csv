@@ -1,0 +1,15 @@
+spec,N,n_cut,incl,pri_cut,outcome,n_sufficient_rows,n_paths,solution_cons,solution_cov,paths,vicin_in_all_paths,kind
+content_guide,6463,13.0,0.8,0.65,LIKES,0,0.0,,,,False,
+content_guide,6463,13.0,0.8,0.65,SAVE,7,3.0,0.6703292888731797,0.14654549912915282,~STAGE * VICIN * IMMED + POS * ~STAGE * VICIN + ~PHOTO * POS * VICIN * ~IMMED,True,
+content_guide,6463,,,,LIKES,283,,0.8223840587645895,0.06586812984830547,PHOTO * POS * STAGE * ~VICIN * ~IMMED,,pooled_path_in_stratum
+content_guide,6463,,,,SAVE,565,,0.6812092681244326,0.10208822504751006,~STAGE * VICIN * IMMED,,pooled_path_in_stratum
+content_guide,6463,,,,SAVE,330,,0.8999873750325981,0.07103719531791167,PHOTO * POS * ~STAGE * VICIN,,pooled_path_in_stratum
+content_guide,6463,,,,SAVE,129,,0.8616531035629634,0.07758372663308591,PHOTO * ~POS * STAGE * VICIN,,pooled_path_in_stratum
+content_guide,6463,,,,SAVE,285,,0.856840994543676,0.06794750618059282,~PHOTO * POS * STAGE * VICIN,,pooled_path_in_stratum
+content_experience,3893,8.0,0.8,0.65,LIKES,3,2.0,0.8352152838462126,0.14139782880475327,PHOTO * POS * VICIN * IMMED + PHOTO * POS * STAGE * ~VICIN * ~IMMED,False,
+content_experience,3893,8.0,0.8,0.65,SAVE,8,4.0,0.6952298670920712,0.1755933411875433,PHOTO * VICIN * IMMED + ~STAGE * VICIN * IMMED + PHOTO * POS * ~STAGE * VICIN + PHOTO * ~POS * STAGE * VICIN,True,
+content_experience,3893,,,,LIKES,142,,0.793014549781115,0.05487461414053953,PHOTO * POS * STAGE * ~VICIN * ~IMMED,,pooled_path_in_stratum
+content_experience,3893,,,,SAVE,320,,0.5319572742660247,0.10119118171905253,~STAGE * VICIN * IMMED,,pooled_path_in_stratum
+content_experience,3893,,,,SAVE,251,,0.7388714815606073,0.10154834777744663,PHOTO * POS * ~STAGE * VICIN,,pooled_path_in_stratum
+content_experience,3893,,,,SAVE,31,,0.7524334652649048,0.026756632783652656,PHOTO * ~POS * STAGE * VICIN,,pooled_path_in_stratum
+content_experience,3893,,,,SAVE,57,,0.7208500818240242,0.0284976441892979,~PHOTO * POS * STAGE * VICIN,,pooled_path_in_stratum

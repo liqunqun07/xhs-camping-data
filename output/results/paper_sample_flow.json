@@ -1,0 +1,7 @@
+{
+  "raw": 15371,
+  "clean": 11018,
+  "complete_cases": 10357,
+  "complete_cases_non_noise": 6353,
+  "noise_share_clean_pct": 38.94
+}

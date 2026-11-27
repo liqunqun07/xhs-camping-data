@@ -1,0 +1,43 @@
+{
+  "flow_raw": 15371,
+  "flow_clean": 11018,
+  "flow_complete_cases": 10357,
+  "flow_complete_cases_non_noise": 6353,
+  "flow_noise_share_clean_pct": 38.94,
+  "lexicon_agreement": {
+    "el_nearby_vs_lex_nearby": {
+      "agreement": 0.6793,
+      "kappa": 0.3145,
+      "share_annotated": 0.2478,
+      "share_lexicon": 0.4361
+    },
+    "photo_guide_vs_lex_staging": {
+      "agreement": 0.8032,
+      "kappa": 0.5804,
+      "share_annotated": 0.3622,
+      "share_lexicon": 0.3873
+    }
+  },
+  "camping_mention_share_by_year": {
+    "2022": 0.9573,
+    "2023": 0.9231,
+    "2024": 0.8142,
+    "2025": 0.8086,
+    "2026": 0.7834
+  },
+  "n_authors_complete_cases": 7984,
+  "share_saves_exceed_likes": 0.2494,
+  "share_saves_exceed_likes_by_year": {
+    "2022": 0.4196,
+    "2023": 0.133,
+    "2024": 0.341,
+    "2025": 0.284,
+    "2026": 0.2567
+  },
+  "content_type_counts": {
+    "guide": 6463,
+    "experience": 3893,
+    "other": 1
+  },
+  "n_zero_photo_notes": 96
+}

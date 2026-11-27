@@ -1,0 +1,19 @@
+# Python dependencies
+# Versions pinned from the verified end-to-end run (macOS, Python 3.10, CPU only)
+pandas==2.3.3
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+statsmodels==0.14.6
+patsy==1.0.2
+matplotlib==3.10.8
+sentence-transformers==6.0.1
+torch==2.9.1
+transformers==5.1.0
+huggingface-hub==1.4.1
+safetensors>=0.4
+umap-learn==0.5.5
+hdbscan==0.8.44
+bertopic==0.17.4
+jieba==0.42.1
+lxml==6.1.3

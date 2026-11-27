@@ -1,0 +1,34 @@
+{
+  "N": 10357,
+  "seed": 20261101,
+  "primary": {
+    "n_cut": 20,
+    "incl": 0.8,
+    "pri_cut": 0.65
+  },
+  "save_intermediate": [
+    {
+      "path": "~STAGE * VICIN * IMMED",
+      "cons": 0.6269701761758243,
+      "raw_cov": 0.10187504242904798
+    },
+    {
+      "path": "PHOTO * POS * ~STAGE * VICIN",
+      "cons": 0.8295892170595508,
+      "raw_cov": 0.08047201841517591
+    },
+    {
+      "path": "PHOTO * ~POS * STAGE * VICIN",
+      "cons": 0.8452899138780545,
+      "raw_cov": 0.061897494804514654
+    },
+    {
+      "path": "~PHOTO * POS * STAGE * VICIN",
+      "cons": 0.8320951533331903,
+      "raw_cov": 0.055771962610530176
+    }
+  ],
+  "save_solution_cons": 0.7119089832311306,
+  "save_solution_cov": 0.21279396139221723,
+  "likes_sufficient_rows": 1
+}

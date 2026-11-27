@@ -1,0 +1,74 @@
+c1,c2,dist,size
+12,24,0.024213,2
+6,36,0.035923,3
+15,30,0.048589,2
+0,11,0.049941,2
+13,16,0.050025,2
+26,33,0.051317,2
+7,38,0.057574,3
+21,37,0.062422,4
+1,35,0.063085,2
+2,18,0.06497,2
+4,42,0.06716,4
+19,25,0.071808,2
+10,31,0.072841,2
+27,46,0.076552,5
+3,43,0.078367,5
+39,45,0.078787,4
+20,22,0.082843,2
+40,49,0.083117,7
+5,29,0.088562,2
+23,50,0.091927,6
+14,28,0.092405,2
+8,52,0.095229,3
+51,53,0.097777,11
+48,58,0.099589,13
+47,59,0.107262,15
+34,55,0.111242,7
+57,60,0.115355,18
+9,56,0.122859,3
+41,61,0.126499,9
+54,62,0.132565,20
+44,64,0.132609,11
+32,65,0.13744,21
+63,67,0.148635,24
+17,66,0.155989,12
+68,69,0.174282,36
+
+topic,name_en,family_en,leaf_order
+9,New Year bonfire events,"Festivals, markets & creative events",0
+14,Industrial art parks,"Festivals, markets & creative events",1
+28,Urban markets & festivals,"Festivals, markets & creative events",2
+32,Outdoor clubs & buddy groups,Hiking & outdoor sports,3
+5,City-fringe hidden gems,Urban parks & city-fringe leisure,4
+29,Pet-friendly outings,Gear & lifestyle culture,5
+8,Sunrise & cloud-sea viewing,Hiking & outdoor sports,6
+20,Riverside & lakeside spots,Urban parks & city-fringe leisure,7
+22,Grassland & highland meadows,Rural idyll & nature viewing,8
+19,Botanical gardens & blooms,Rural idyll & nature viewing,9
+25,Chengdu urban parks & citywalk,Urban parks & city-fringe leisure,10
+10,Coastal city trips,Coastal & hot-spring resorts,11
+31,Shenzhen parks & coast,Urban parks & city-fringe leisure,12
+0,Family farm parks,Family farms & team-building,13
+11,Hot springs & water parks,Coastal & hot-spring resorts,14
+2,Farmstead team-building,Family farms & team-building,15
+18,Hot-spring courtyard stays,Coastal & hot-spring resorts,16
+13,Ancient villages & secret spots,Rural idyll & nature viewing,17
+16,Rural villages & rice fields,Rural idyll & nature viewing,18
+27,Chongqing city-fringe trips,Urban parks & city-fringe leisure,19
+4,Hiking & trekking routes,Hiking & outdoor sports,20
+7,Urban park cycling,Urban parks & city-fringe leisure,21
+15,Autumn foliage guides,Rural idyll & nature viewing,22
+30,Urban scenic landmarks,Urban parks & city-fringe leisure,23
+17,HK/TW luxury camping,Aesthetic & luxury experiences,24
+1,Overseas luxury camping,Aesthetic & luxury experiences,25
+35,Australian vineyard stays,Aesthetic & luxury experiences,26
+26,Space-cabin nature healing,Aesthetic & luxury experiences,27
+33,Wild-luxury stays,Aesthetic & luxury experiences,28
+34,Camping gear guides,Gear & lifestyle culture,29
+23,Chengdu & west-Sichuan fringe,Urban parks & city-fringe leisure,30
+3,Aesthetic gear & records,Aesthetic & luxury experiences,31
+21,Guangdong luxury campsites,Aesthetic & luxury experiences,32
+6,Hangzhou campsites,Urban parks & city-fringe leisure,33
+12,Shanghai campsite services,Aesthetic & luxury experiences,34
+24,Team-building camping,Family farms & team-building,35

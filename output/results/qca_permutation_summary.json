@@ -1,0 +1,28 @@
+{
+  "LIKES": {
+    "observed": {
+      "n_sufficient_rows": 1,
+      "max_row_consistency": 0.8241167068481445,
+      "solution_cov": 0.06190841719389936,
+      "n_paths": 1
+    },
+    "null_mean_sufficient_rows": 0.0,
+    "null_share_with_any_sufficient_row": 0.0,
+    "p_sufficient_rows": 0.004975124378109453,
+    "p_solution_cov": 0.004975124378109453,
+    "p_max_row_consistency": 0.009950248756218905
+  },
+  "SAVE": {
+    "observed": {
+      "n_sufficient_rows": 9,
+      "max_row_consistency": 0.8668199181556702,
+      "solution_cov": 0.21279396139221723,
+      "n_paths": 4
+    },
+    "null_mean_sufficient_rows": 0.005,
+    "null_share_with_any_sufficient_row": 0.005,
+    "p_sufficient_rows": 0.004975124378109453,
+    "p_solution_cov": 0.004975124378109453,
+    "p_max_row_consistency": 0.004975124378109453
+  }
+}

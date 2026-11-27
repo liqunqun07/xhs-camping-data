@@ -1,0 +1,43 @@
+check,stage,term,coef,irr,ci_low,ci_high,p,n
+free_elasticity,commitment_star_given_like,log_like1,0.9837,2.6742,2.6325,2.7166,0.0,10357
+free_elasticity,commitment_star_given_like,pic_num,-0.0017,0.9983,0.9943,1.0023,0.4092800550757968,10357
+free_elasticity,commitment_star_given_like,sentiment_z,0.0054,1.0055,0.9803,1.0312,0.6734642787757775,10357
+free_elasticity,commitment_star_given_like,photo_guide,-0.075,0.9278,0.8972,0.9594,1.1565451874815532e-05,10357
+free_elasticity,commitment_star_given_like,el_nearby,0.0908,1.0951,1.0586,1.1328,1.4442526747423777e-07,10357
+free_elasticity,commitment_star_given_like,immediacy,0.0424,1.0433,1.0041,1.0841,0.030163883459635627,10357
+photo_bands,approval_likes,"C(pic_band, Treatment('b0_3'))[T.b4_6]",-0.0578,0.9439,0.6895,1.292,0.7184237855140402,10357
+photo_bands,approval_likes,"C(pic_band, Treatment('b0_3'))[T.b7_9]",0.2982,1.3475,0.9968,1.8216,0.052499289925165026,10357
+photo_bands,approval_likes,"C(pic_band, Treatment('b0_3'))[T.b10_17]",0.5497,1.7326,1.2933,2.3213,0.00022987909751231723,10357
+photo_bands,approval_likes,"C(pic_band, Treatment('b0_3'))[T.b18plus]",0.7605,2.1394,1.5697,2.916,1.4790896996637244e-06,10357
+author_proxies,approval_likes,pic_num,0.0449,1.046,1.0337,1.0583,7.301053581954967e-14,10357
+author_proxies,approval_likes,sentiment_z,0.1132,1.1198,1.0564,1.187,0.00014011378381003137,10357
+author_proxies,approval_likes,photo_guide,-0.0566,0.945,0.8549,1.0447,0.26884567895146294,10357
+author_proxies,approval_likes,el_nearby,-0.2343,0.7911,0.714,0.8766,7.554822522159207e-06,10357
+author_proxies,approval_likes,immediacy,-0.0119,0.9882,0.8933,1.0931,0.8176287956201466,10357
+author_proxies,commitment_star_given_like,pic_num,-0.0036,0.9964,0.9923,1.0006,0.09044381011453372,10357
+author_proxies,commitment_star_given_like,sentiment_z,0.003,1.003,0.9786,1.0281,0.8102155966736005,10357
+author_proxies,commitment_star_given_like,photo_guide,-0.0755,0.9272,0.8965,0.959,1.0930077709306443e-05,10357
+author_proxies,commitment_star_given_like,el_nearby,0.0948,1.0994,1.0618,1.1384,9.462820091937666e-08,10357
+author_proxies,commitment_star_given_like,immediacy,0.0411,1.0419,1.0023,1.0831,0.03781694699605264,10357
+camping_mention_subset,approval_likes,pic_num,0.054,1.0555,1.042,1.0693,2.823525446449328e-16,8793
+camping_mention_subset,approval_likes,sentiment_z,0.1262,1.1345,1.0603,1.2138,0.0002534413665116399,8793
+camping_mention_subset,approval_likes,photo_guide,-0.0447,0.9563,0.8571,1.067,0.4241943486043691,8793
+camping_mention_subset,approval_likes,el_nearby,-0.2038,0.8156,0.7305,0.9107,0.00029100472977371,8793
+camping_mention_subset,approval_likes,immediacy,0.0053,1.0054,0.9019,1.1207,0.92311793648108,8793
+camping_mention_subset,commitment_star_given_like,pic_num,-0.0027,0.9974,0.9932,1.0015,0.21117657087680797,8793
+camping_mention_subset,commitment_star_given_like,sentiment_z,0.0063,1.0063,0.9804,1.0329,0.635545986292251,8793
+camping_mention_subset,commitment_star_given_like,photo_guide,-0.0848,0.9187,0.8874,0.9511,1.6349269400881777e-06,8793
+camping_mention_subset,commitment_star_given_like,el_nearby,0.0725,1.0752,1.0392,1.1125,3.0101109467581672e-05,8793
+camping_mention_subset,commitment_star_given_like,immediacy,0.0297,1.0301,0.992,1.0697,0.12257403931973163,8793
+lexicon_detectors,commitment_star_given_like,lex_nearby,0.0475,1.0487,1.0098,1.0891,0.01369137467488354,10357
+lexicon_detectors,commitment_star_given_like,lex_staging,-0.0867,0.917,0.8862,0.9488,6.420030916961199e-07,10357
+batch_fe,approval_likes,pic_num,0.0536,1.0551,1.0425,1.0677,1.4959324849026211e-18,10357
+batch_fe,approval_likes,sentiment_z,0.1264,1.1347,1.0685,1.205,3.7600415935124504e-05,10357
+batch_fe,approval_likes,photo_guide,-0.0618,0.9401,0.8496,1.0401,0.23101407603375035,10357
+batch_fe,approval_likes,el_nearby,-0.2495,0.7792,0.7039,0.8626,1.5295421549898204e-06,10357
+batch_fe,approval_likes,immediacy,0.0071,1.0071,0.9098,1.1149,0.891064042990994,10357
+batch_fe,commitment_star_given_like,pic_num,-0.0024,0.9976,0.9935,1.0017,0.256605410884986,10357
+batch_fe,commitment_star_given_like,sentiment_z,0.0001,1.0001,0.9753,1.0255,0.9935729328625166,10357
+batch_fe,commitment_star_given_like,photo_guide,-0.0733,0.9293,0.8984,0.9612,2.1238111383259098e-05,10357
+batch_fe,commitment_star_given_like,el_nearby,0.0854,1.0891,1.0523,1.1273,1.1752675360667438e-06,10357
+batch_fe,commitment_star_given_like,immediacy,0.0618,1.0637,1.0236,1.1055,0.0016597065181276956,10357
